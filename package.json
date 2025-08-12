@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build --base=/mebleriia-02/",
+    "build": "vite build --base=/js_118_mykhailo-moskalov/",
     "preview": "vite preview"
   },
   "devDependencies": {
